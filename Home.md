@@ -38,12 +38,7 @@ Para cada lenguaje, complete la siguiente información:
 | Característica principal | La característica principal de Java es su independencia de la plataforma (ser multiplataforma), resumida en su famoso lema: "Escribe una vez, ejecuta en cualquier parte"  |
 | ¿Para qué se utiliza actualmente? |Java se utiliza actualmente de forma masiva en el desarrollo de software empresarial, aplicaciones backend, servicios en la nube y sistemas de gran escala. |
 | ¿Se sigue utilizando? |Sí, Java se sigue utilizando de forma masiva en todo el mundo. |
-| Ejemplo de uso |  | java
-public class Saludo {
-    public static void main(String[] args) {
-        System.out.println("¡Hola, mundo en Java!");
-    }
-}|
+| Ejemplo de uso |   Ejemplo básico: "Hola, Mundo" Este es el programa más sencillo en Java. Muestra un mensaje en la pantalla|
 # C ++
 | Aspecto | Información |
 |---|---|
@@ -64,7 +59,7 @@ public class Saludo {
 | Característica principal | La característica principal de Python es su sintaxis clara, legible y muy parecida al La característica principal del lenguaje de programación C es su minimalismo combinado con una gran eficiencia y control a bajo nivel sobre el hardware y la memoria |
 | ¿Para qué se utiliza actualmente? |El lenguaje de programación C se utiliza actualmente para desarrollar software que requiere un alto rendimiento, control directo del hardware y gran eficiencia de recursos |
 | ¿Se sigue utilizando? | Sí, el lenguaje de programación C se sigue utilizando de forma masiva hoy en día, a pesar de haber sido creado en la década de 1970 |
-| Ejemplo de uso |Plurales de palabras terminadas en Z: Se cambia la z por c.• Ejemplo: Pez → pe c es.|
+| Ejemplo de uso |Un ejemplo básico de uso de PHP es crear un archivo que imprima un mensaje en el navegador web y combine código dinámico con HTML|
 # C 
 | Aspecto | Información |
 |---|---|
@@ -73,7 +68,8 @@ public class Saludo {
 | ¿Para qué fue creado? |PHP fue creado originalmente para facilitar la creación de páginas web dinámicas y realizar tareas relacionadas con formularios y el seguimiento de visitas en sitios web.|
 | Característica principal |La característica principal de PHP es que es un lenguaje de programación del lado del servidor, diseñado especialmente para crear páginas web dinámicas y aplicaciones web.|
 | ¿Para qué se utiliza actualmente? |  PHP es un lenguaje de programación utilizado para crear sitios web dinámicos, tiendas en línea, blogs, sistemas de usuarios y aplicaciones web, como WordPress.|
-
+| ¿Se sigue utilizando? | Sí, el lenguaje de programación C se sigue utilizando de forma masiva en la actualidad. Aunque aparecieron muchos lenguajes modernos, C sigue siendo un pilar fundamental de la tecnología.|
+| Ejemplo de uso |Plurales de palabras terminadas en Z: Se cambia la z por c.• Ejemplo: Pez → pe c es.|
 # Ruby
 | Aspecto | Información |
 |---|---|
@@ -83,15 +79,19 @@ public class Saludo {
 | Característica principal | La característica principal de Ruby es su sintaxis sencilla y flexible, además de estar completamente orientado a objetos, lo que permite escribir código de manera clara y fácil de entender.|
 | ¿Para qué se utiliza actualmente? |El lenguaje de programación Ruby se utiliza actualmente principalmente para desarrollar aplicaciones web, sitios web, automatización, herramientas de software y aplicaciones del lado del servidor. |
 | ¿Se sigue utilizando? | Sí, Ruby se sigue utilizando y mantiene una comunidad activa, especialmente en el desarrollo de aplicaciones web mediante el framework Ruby on Rails.|
+| Ejemplo de uso |Un ejemplo básico de uso del lenguaje de programación Ruby es un script sencillo para imprimir un mensaje en la consola y utilizar un bucle básico|
 
-# C 
+
+# FORTRAN / FORTRAN 90
 | Aspecto | Información |
 |---|---|
-| Año de creación | PHP fue creado en 1994 por el programador danés-canadiense Rasmus Lerdorf.  |
-| Creador o institución |El lenguaje de programación PHP fue creado por Rasmus Lerdorf en 1994, inicialmente como un conjunto de herramientas para administrar su página web personal. |
-| ¿Para qué fue creado? |PHP fue creado originalmente para facilitar la creación de páginas web dinámicas y realizar tareas relacionadas con formularios y el seguimiento de visitas en sitios web.|
-| Característica principal |La característica principal de PHP es que es un lenguaje de programación del lado del servidor, diseñado especialmente para crear páginas web dinámicas y aplicaciones web.|
-| ¿Para qué se utiliza actualmente? |  PHP es un lenguaje de programación utilizado para crear sitios web dinámicos, tiendas en línea, blogs, sistemas de usuarios y aplicaciones web, como WordPress.|
+| Año de creación | FORTRAN (original): Fue creado en 1954 y lanzado comercialmente en 1957 por IBM bajo la dirección de John Backus.|
+| Creador o institución |FORTRAN fue creado por John Backus junto a un equipo de ingenieros en la empresa IBM en 1957.  |
+| ¿Para qué fue creado? |FORTRAN (creado originalmente como Formula Translating System por IBM en la década de 1950) fue creado para facilitar la programación de cálculos científicos, matemáticos y de ingeniería|
+| Característica principal | La característica principal de Ruby es su sintaxis sencilla y flexible, además de estar completamente orientado a objetos, lo que permite escribir código de manera clara y fácil de entender.|
+| ¿Para qué se utiliza actualmente? |El lenguaje de programación Ruby se utiliza actualmente principalmente para desarrollar aplicaciones web, sitios web, automatización, herramientas de software y aplicaciones del lado del servidor. |
+| ¿Se sigue utilizando? | Sí, Ruby se sigue utilizando y mantiene una comunidad activa, especialmente en el desarrollo de aplicaciones web mediante el framework Ruby on Rails.|
+| Ejemplo de uso |Un ejemplo básico de uso del lenguaje de programación Ruby es un script sencillo para imprimir un mensaje en la consola y utilizar un bucle básico
 
 
 
