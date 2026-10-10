@@ -19,6 +19,13 @@ Java es un lenguaje de programación ampliamente utilizado para codificar aplica
 awz
 - Enlace:
 https://aws.amazon.com/es/what-is/java
+# C 
+El lenguaje C sigue siendo una referencia para entender cómo funciona la programación por dentro. Aunque no sea el lenguaje más sencillo para empezar, ayuda a comprender memoria, compilación, estructuras básicas y eficiencia.
+- Nombre de la fuente:
+OpenWebinars
+- Enlace:
+https://openwebinars.net/blog/que-es-c/
+
 - # C++
 C++ es un ejemplo de lenguaje de programación compilado, multiparadigma, principalmente de tipo imperativo y orientado a objetos, incluyendo también programación genérica y funcional.
 - Nombre de la fuente: UVa
@@ -162,17 +169,6 @@ Para cada lenguaje, complete la siguiente información:
 Para cada lenguaje consulte **registre las fuentes usadas**.
 
 Registre:
-# python
-- Nombre de la fuente.
-teradata.
-- Enlace.
-https://www.teradata.com/insights/data-platform/what-is-python-programming-language
-# java
-- Nombre de la fuente.
-- Enlace.
-https://www.teradata.com/insights/data-platform/what-is-python-programming-language
-
-
 ## Uso de Inteligencia Artificial
 
 Puede utilizar herramientas como ChatGPT, Gemini o Copilot para orientarse.
@@ -188,12 +184,19 @@ Los datos utilizados en el trabajo deben verificarse mediante páginas web, docu
 Responda con sus propias palabras:
 
 1. ¿Cuál es el lenguaje más antiguo de los investigados?
+
 El lenguaje más antiguo de los investigados es FORTRAN. Fue desarrollado por un equipo dirigido por John Backus en IBM. El primer programa FORTRAN funcionó en 1954 y su lanzamiento comercial ocurrió en 1957. Por eso, es anterior a COBOL, que apareció en 1959.
+
 2. ¿Cuál es el lenguaje más reciente?
+
 De los lenguajes considerados en esta investigación, Python es el más reciente. Fue creado a comienzos de la década de 1990 por Guido van Rossum en los Países Bajos. La documentación oficial de Python indica que sus primeras versiones fueron desarrolladas entre 1991 y 1995.
+
 3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
+
 Yo creo que COBOL y FORTRAN todavía se utilizan porque fueron lenguajes muy importantes para crear sistemas que siguen funcionando actualmente. Muchas empresas e instituciones tienen programas antiguos que todavía cumplen bien su función, por lo que cambiarlos completamente a otro lenguaje podría ser costoso y complicado. Además, FORTRAN continúa siendo útil en áreas científicas y de ingeniería, mientras que COBOL fue utilizado ampliamente para procesos empresariales y gubernamentales.
+
 4. ¿Cómo comprobó que la información encontrada era confiable?
+
 Para comprobar que la información era confiable, comparé los datos entre diferentes fuentes y preferí páginas de instituciones reconocidas. Por ejemplo, utilicé información de IBM, del Computer History Museum, del Smithsonian National Museum of American History y de la página oficial de Python. También revisé que las fechas de creación coincidieran entre las fuentes y que la información tuviera respaldo histórico. Por eso considero que los datos utilizados son confiables.
 
 ## Entrega
